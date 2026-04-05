@@ -1,0 +1,49 @@
+name: flow
+description: An anime opinion platform.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Backend & Auth
+  appwrite: ^23.0.0
+  
+  # State Management
+  flutter_bloc: ^9.0.0
+  equatable: ^2.0.5
+
+  # UI & Navigation
+  cupertino_icons: ^1.0.8
+  google_fonts: ^8.0.2
+  
+  # Media Handling & Caching
+  image_picker: ^1.1.0
+  flutter_image_compress: ^2.4.0
+  path_provider: ^2.1.3
+  cached_network_image: ^3.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  # Added this to handle the app icon generation
+  flutter_launcher_icons: ^0.13.1
+
+# Configuration for your App Icon
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/flow.png" # Make sure the file extension matches (png/jpg)
+  min_sdk_android: 21 
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/flow.png
+    # Add this if you have a folder for other images later
+    # - assets/images/
